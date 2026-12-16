@@ -28,6 +28,7 @@ It also introduces 64-bit x86 Assembly through NASM, including the process of as
 | `2-add_node.c` | Adds a node at the beginning |
 | `3-add_node_end.c` | Adds a node at the end |
 | `4-free_list.c` | Frees a linked list |
+| `100-first.c` | Uses a constructor to execute code before `main()` |
 | `101-hello_winmingle.asm` | 64-bit Assembly program using `printf` |
 
 ## Requirements
